@@ -1,0 +1,32 @@
+
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-image: url(clima-mundial.jpg);
+    background-size: cover;
+
+}
+.card:hover {
+    transform: scale(1.03);
+    transition: 1.0 ease-in-out;
+    
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: white;
+  
+}
+
+footer p {
+    color:  black;
+    font-size: 1.5rem;
+    background-color: lightblue;
+    padding: 0.5rem;
+    margin-top: 10px;
+}
+footer p:hover {
+    background-color: blue;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
